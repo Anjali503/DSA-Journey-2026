@@ -53,6 +53,7 @@ Maintaining consistency by solving problems daily and continuously improving alg
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Anjali503/DSA-Journey-2026/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0189-rotate-array](https://github.com/Anjali503/DSA-Journey-2026/tree/master/0189-rotate-array) |
 | [0204-count-primes](https://github.com/Anjali503/DSA-Journey-2026/tree/master/0204-count-primes) |
+| [0217-contains-duplicate](https://github.com/Anjali503/DSA-Journey-2026/tree/master/0217-contains-duplicate) |
 | [0238-product-of-array-except-self](https://github.com/Anjali503/DSA-Journey-2026/tree/master/0238-product-of-array-except-self) |
 | [0283-move-zeroes](https://github.com/Anjali503/DSA-Journey-2026/tree/master/0283-move-zeroes) |
 | [0334-increasing-triplet-subsequence](https://github.com/Anjali503/DSA-Journey-2026/tree/master/0334-increasing-triplet-subsequence) |
@@ -106,6 +107,7 @@ Maintaining consistency by solving problems daily and continuously improving alg
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/Anjali503/DSA-Journey-2026/tree/master/0001-two-sum) |
+| [0217-contains-duplicate](https://github.com/Anjali503/DSA-Journey-2026/tree/master/0217-contains-duplicate) |
 | [1207-unique-number-of-occurrences](https://github.com/Anjali503/DSA-Journey-2026/tree/master/1207-unique-number-of-occurrences) |
 | [1657-determine-if-two-strings-are-close](https://github.com/Anjali503/DSA-Journey-2026/tree/master/1657-determine-if-two-strings-are-close) |
 | [1679-max-number-of-k-sum-pairs](https://github.com/Anjali503/DSA-Journey-2026/tree/master/1679-max-number-of-k-sum-pairs) |
@@ -114,6 +116,7 @@ Maintaining consistency by solving problems daily and continuously improving alg
 ## Sorting
 |  |
 | ------- |
+| [0217-contains-duplicate](https://github.com/Anjali503/DSA-Journey-2026/tree/master/0217-contains-duplicate) |
 | [1657-determine-if-two-strings-are-close](https://github.com/Anjali503/DSA-Journey-2026/tree/master/1657-determine-if-two-strings-are-close) |
 | [1679-max-number-of-k-sum-pairs](https://github.com/Anjali503/DSA-Journey-2026/tree/master/1679-max-number-of-k-sum-pairs) |
 ## Sliding Window
