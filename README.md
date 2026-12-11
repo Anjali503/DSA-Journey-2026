@@ -133,6 +133,7 @@ Maintaining consistency by solving problems daily and continuously improving alg
 ## Math
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/Anjali503/DSA-Journey-2026/tree/master/0002-add-two-numbers) |
 | [0172-factorial-trailing-zeroes](https://github.com/Anjali503/DSA-Journey-2026/tree/master/0172-factorial-trailing-zeroes) |
 | [0189-rotate-array](https://github.com/Anjali503/DSA-Journey-2026/tree/master/0189-rotate-array) |
 | [0204-count-primes](https://github.com/Anjali503/DSA-Journey-2026/tree/master/0204-count-primes) |
@@ -168,4 +169,12 @@ Maintaining consistency by solving problems daily and continuously improving alg
 |  |
 | ------- |
 | [2352-equal-row-and-column-pairs](https://github.com/Anjali503/DSA-Journey-2026/tree/master/2352-equal-row-and-column-pairs) |
+## Linked List
+|  |
+| ------- |
+| [0002-add-two-numbers](https://github.com/Anjali503/DSA-Journey-2026/tree/master/0002-add-two-numbers) |
+## Recursion
+|  |
+| ------- |
+| [0002-add-two-numbers](https://github.com/Anjali503/DSA-Journey-2026/tree/master/0002-add-two-numbers) |
 <!---LeetCode Topics End-->
