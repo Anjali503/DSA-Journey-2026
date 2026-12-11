@@ -51,6 +51,7 @@ Maintaining consistency by solving problems daily and continuously improving alg
 | [0001-two-sum](https://github.com/Anjali503/DSA-Journey-2026/tree/master/0001-two-sum) |
 | [0011-container-with-most-water](https://github.com/Anjali503/DSA-Journey-2026/tree/master/0011-container-with-most-water) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Anjali503/DSA-Journey-2026/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0049-group-anagrams](https://github.com/Anjali503/DSA-Journey-2026/tree/master/0049-group-anagrams) |
 | [0189-rotate-array](https://github.com/Anjali503/DSA-Journey-2026/tree/master/0189-rotate-array) |
 | [0204-count-primes](https://github.com/Anjali503/DSA-Journey-2026/tree/master/0204-count-primes) |
 | [0217-contains-duplicate](https://github.com/Anjali503/DSA-Journey-2026/tree/master/0217-contains-duplicate) |
@@ -94,6 +95,7 @@ Maintaining consistency by solving problems daily and continuously improving alg
 ## String
 |  |
 | ------- |
+| [0049-group-anagrams](https://github.com/Anjali503/DSA-Journey-2026/tree/master/0049-group-anagrams) |
 | [0242-valid-anagram](https://github.com/Anjali503/DSA-Journey-2026/tree/master/0242-valid-anagram) |
 | [0392-is-subsequence](https://github.com/Anjali503/DSA-Journey-2026/tree/master/0392-is-subsequence) |
 | [0443-string-compression](https://github.com/Anjali503/DSA-Journey-2026/tree/master/0443-string-compression) |
@@ -110,6 +112,7 @@ Maintaining consistency by solving problems daily and continuously improving alg
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/Anjali503/DSA-Journey-2026/tree/master/0001-two-sum) |
+| [0049-group-anagrams](https://github.com/Anjali503/DSA-Journey-2026/tree/master/0049-group-anagrams) |
 | [0217-contains-duplicate](https://github.com/Anjali503/DSA-Journey-2026/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/Anjali503/DSA-Journey-2026/tree/master/0242-valid-anagram) |
 | [1207-unique-number-of-occurrences](https://github.com/Anjali503/DSA-Journey-2026/tree/master/1207-unique-number-of-occurrences) |
@@ -120,6 +123,7 @@ Maintaining consistency by solving problems daily and continuously improving alg
 ## Sorting
 |  |
 | ------- |
+| [0049-group-anagrams](https://github.com/Anjali503/DSA-Journey-2026/tree/master/0049-group-anagrams) |
 | [0217-contains-duplicate](https://github.com/Anjali503/DSA-Journey-2026/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/Anjali503/DSA-Journey-2026/tree/master/0242-valid-anagram) |
 | [1657-determine-if-two-strings-are-close](https://github.com/Anjali503/DSA-Journey-2026/tree/master/1657-determine-if-two-strings-are-close) |
