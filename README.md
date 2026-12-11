@@ -93,6 +93,7 @@ Maintaining consistency by solving problems daily and continuously improving alg
 ## String
 |  |
 | ------- |
+| [0242-valid-anagram](https://github.com/Anjali503/DSA-Journey-2026/tree/master/0242-valid-anagram) |
 | [0392-is-subsequence](https://github.com/Anjali503/DSA-Journey-2026/tree/master/0392-is-subsequence) |
 | [0443-string-compression](https://github.com/Anjali503/DSA-Journey-2026/tree/master/0443-string-compression) |
 | [1328-break-a-palindrome](https://github.com/Anjali503/DSA-Journey-2026/tree/master/1328-break-a-palindrome) |
@@ -108,6 +109,7 @@ Maintaining consistency by solving problems daily and continuously improving alg
 | ------- |
 | [0001-two-sum](https://github.com/Anjali503/DSA-Journey-2026/tree/master/0001-two-sum) |
 | [0217-contains-duplicate](https://github.com/Anjali503/DSA-Journey-2026/tree/master/0217-contains-duplicate) |
+| [0242-valid-anagram](https://github.com/Anjali503/DSA-Journey-2026/tree/master/0242-valid-anagram) |
 | [1207-unique-number-of-occurrences](https://github.com/Anjali503/DSA-Journey-2026/tree/master/1207-unique-number-of-occurrences) |
 | [1657-determine-if-two-strings-are-close](https://github.com/Anjali503/DSA-Journey-2026/tree/master/1657-determine-if-two-strings-are-close) |
 | [1679-max-number-of-k-sum-pairs](https://github.com/Anjali503/DSA-Journey-2026/tree/master/1679-max-number-of-k-sum-pairs) |
@@ -117,6 +119,7 @@ Maintaining consistency by solving problems daily and continuously improving alg
 |  |
 | ------- |
 | [0217-contains-duplicate](https://github.com/Anjali503/DSA-Journey-2026/tree/master/0217-contains-duplicate) |
+| [0242-valid-anagram](https://github.com/Anjali503/DSA-Journey-2026/tree/master/0242-valid-anagram) |
 | [1657-determine-if-two-strings-are-close](https://github.com/Anjali503/DSA-Journey-2026/tree/master/1657-determine-if-two-strings-are-close) |
 | [1679-max-number-of-k-sum-pairs](https://github.com/Anjali503/DSA-Journey-2026/tree/master/1679-max-number-of-k-sum-pairs) |
 ## Sliding Window
