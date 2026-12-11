@@ -90,6 +90,7 @@ Maintaining consistency by solving problems daily and continuously improving alg
 | [0392-is-subsequence](https://github.com/Anjali503/DSA-Journey-2026/tree/master/0392-is-subsequence) |
 | [0443-string-compression](https://github.com/Anjali503/DSA-Journey-2026/tree/master/0443-string-compression) |
 | [1679-max-number-of-k-sum-pairs](https://github.com/Anjali503/DSA-Journey-2026/tree/master/1679-max-number-of-k-sum-pairs) |
+| [3983-subsequence-after-one-replacement](https://github.com/Anjali503/DSA-Journey-2026/tree/master/3983-subsequence-after-one-replacement) |
 ## String
 |  |
 | ------- |
@@ -99,6 +100,7 @@ Maintaining consistency by solving problems daily and continuously improving alg
 | [1328-break-a-palindrome](https://github.com/Anjali503/DSA-Journey-2026/tree/master/1328-break-a-palindrome) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/Anjali503/DSA-Journey-2026/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
 | [1657-determine-if-two-strings-are-close](https://github.com/Anjali503/DSA-Journey-2026/tree/master/1657-determine-if-two-strings-are-close) |
+| [3983-subsequence-after-one-replacement](https://github.com/Anjali503/DSA-Journey-2026/tree/master/3983-subsequence-after-one-replacement) |
 ## Dynamic Programming
 |  |
 | ------- |
