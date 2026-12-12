@@ -58,6 +58,7 @@ Maintaining consistency by solving problems daily and continuously improving alg
 | [0238-product-of-array-except-self](https://github.com/Anjali503/DSA-Journey-2026/tree/master/0238-product-of-array-except-self) |
 | [0283-move-zeroes](https://github.com/Anjali503/DSA-Journey-2026/tree/master/0283-move-zeroes) |
 | [0334-increasing-triplet-subsequence](https://github.com/Anjali503/DSA-Journey-2026/tree/master/0334-increasing-triplet-subsequence) |
+| [0347-top-k-frequent-elements](https://github.com/Anjali503/DSA-Journey-2026/tree/master/0347-top-k-frequent-elements) |
 | [0643-maximum-average-subarray-i](https://github.com/Anjali503/DSA-Journey-2026/tree/master/0643-maximum-average-subarray-i) |
 | [0724-find-pivot-index](https://github.com/Anjali503/DSA-Journey-2026/tree/master/0724-find-pivot-index) |
 | [1004-max-consecutive-ones-iii](https://github.com/Anjali503/DSA-Journey-2026/tree/master/1004-max-consecutive-ones-iii) |
@@ -115,6 +116,7 @@ Maintaining consistency by solving problems daily and continuously improving alg
 | [0049-group-anagrams](https://github.com/Anjali503/DSA-Journey-2026/tree/master/0049-group-anagrams) |
 | [0217-contains-duplicate](https://github.com/Anjali503/DSA-Journey-2026/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/Anjali503/DSA-Journey-2026/tree/master/0242-valid-anagram) |
+| [0347-top-k-frequent-elements](https://github.com/Anjali503/DSA-Journey-2026/tree/master/0347-top-k-frequent-elements) |
 | [1207-unique-number-of-occurrences](https://github.com/Anjali503/DSA-Journey-2026/tree/master/1207-unique-number-of-occurrences) |
 | [1657-determine-if-two-strings-are-close](https://github.com/Anjali503/DSA-Journey-2026/tree/master/1657-determine-if-two-strings-are-close) |
 | [1679-max-number-of-k-sum-pairs](https://github.com/Anjali503/DSA-Journey-2026/tree/master/1679-max-number-of-k-sum-pairs) |
@@ -126,6 +128,7 @@ Maintaining consistency by solving problems daily and continuously improving alg
 | [0049-group-anagrams](https://github.com/Anjali503/DSA-Journey-2026/tree/master/0049-group-anagrams) |
 | [0217-contains-duplicate](https://github.com/Anjali503/DSA-Journey-2026/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/Anjali503/DSA-Journey-2026/tree/master/0242-valid-anagram) |
+| [0347-top-k-frequent-elements](https://github.com/Anjali503/DSA-Journey-2026/tree/master/0347-top-k-frequent-elements) |
 | [1657-determine-if-two-strings-are-close](https://github.com/Anjali503/DSA-Journey-2026/tree/master/1657-determine-if-two-strings-are-close) |
 | [1679-max-number-of-k-sum-pairs](https://github.com/Anjali503/DSA-Journey-2026/tree/master/1679-max-number-of-k-sum-pairs) |
 ## Sliding Window
@@ -169,6 +172,7 @@ Maintaining consistency by solving problems daily and continuously improving alg
 ## Counting
 |  |
 | ------- |
+| [0347-top-k-frequent-elements](https://github.com/Anjali503/DSA-Journey-2026/tree/master/0347-top-k-frequent-elements) |
 | [1657-determine-if-two-strings-are-close](https://github.com/Anjali503/DSA-Journey-2026/tree/master/1657-determine-if-two-strings-are-close) |
 ## Matrix
 |  |
@@ -186,4 +190,20 @@ Maintaining consistency by solving problems daily and continuously improving alg
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/Anjali503/DSA-Journey-2026/tree/master/0002-add-two-numbers) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0347-top-k-frequent-elements](https://github.com/Anjali503/DSA-Journey-2026/tree/master/0347-top-k-frequent-elements) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [0347-top-k-frequent-elements](https://github.com/Anjali503/DSA-Journey-2026/tree/master/0347-top-k-frequent-elements) |
+## Bucket Sort
+|  |
+| ------- |
+| [0347-top-k-frequent-elements](https://github.com/Anjali503/DSA-Journey-2026/tree/master/0347-top-k-frequent-elements) |
+## Quickselect
+|  |
+| ------- |
+| [0347-top-k-frequent-elements](https://github.com/Anjali503/DSA-Journey-2026/tree/master/0347-top-k-frequent-elements) |
 <!---LeetCode Topics End-->
