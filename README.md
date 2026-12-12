@@ -69,6 +69,7 @@ Maintaining consistency by solving problems daily and continuously improving alg
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/Anjali503/DSA-Journey-2026/tree/master/1752-check-if-array-is-sorted-and-rotated) |
 | [2215-find-the-difference-of-two-arrays](https://github.com/Anjali503/DSA-Journey-2026/tree/master/2215-find-the-difference-of-two-arrays) |
 | [2352-equal-row-and-column-pairs](https://github.com/Anjali503/DSA-Journey-2026/tree/master/2352-equal-row-and-column-pairs) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Anjali503/DSA-Journey-2026/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -82,6 +83,7 @@ Maintaining consistency by solving problems daily and continuously improving alg
 | [0011-container-with-most-water](https://github.com/Anjali503/DSA-Journey-2026/tree/master/0011-container-with-most-water) |
 | [0334-increasing-triplet-subsequence](https://github.com/Anjali503/DSA-Journey-2026/tree/master/0334-increasing-triplet-subsequence) |
 | [1328-break-a-palindrome](https://github.com/Anjali503/DSA-Journey-2026/tree/master/1328-break-a-palindrome) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Anjali503/DSA-Journey-2026/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Two Pointers
 |  |
 | ------- |
@@ -131,6 +133,7 @@ Maintaining consistency by solving problems daily and continuously improving alg
 | [0347-top-k-frequent-elements](https://github.com/Anjali503/DSA-Journey-2026/tree/master/0347-top-k-frequent-elements) |
 | [1657-determine-if-two-strings-are-close](https://github.com/Anjali503/DSA-Journey-2026/tree/master/1657-determine-if-two-strings-are-close) |
 | [1679-max-number-of-k-sum-pairs](https://github.com/Anjali503/DSA-Journey-2026/tree/master/1679-max-number-of-k-sum-pairs) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Anjali503/DSA-Journey-2026/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Sliding Window
 |  |
 | ------- |
@@ -149,6 +152,7 @@ Maintaining consistency by solving problems daily and continuously improving alg
 | [0172-factorial-trailing-zeroes](https://github.com/Anjali503/DSA-Journey-2026/tree/master/0172-factorial-trailing-zeroes) |
 | [0189-rotate-array](https://github.com/Anjali503/DSA-Journey-2026/tree/master/0189-rotate-array) |
 | [0204-count-primes](https://github.com/Anjali503/DSA-Journey-2026/tree/master/0204-count-primes) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Anjali503/DSA-Journey-2026/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Enumeration
 |  |
 | ------- |
