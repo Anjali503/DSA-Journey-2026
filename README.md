@@ -52,6 +52,7 @@ Maintaining consistency by solving problems daily and continuously improving alg
 | [0011-container-with-most-water](https://github.com/Anjali503/DSA-Journey-2026/tree/master/0011-container-with-most-water) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Anjali503/DSA-Journey-2026/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0049-group-anagrams](https://github.com/Anjali503/DSA-Journey-2026/tree/master/0049-group-anagrams) |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/Anjali503/DSA-Journey-2026/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0189-rotate-array](https://github.com/Anjali503/DSA-Journey-2026/tree/master/0189-rotate-array) |
 | [0204-count-primes](https://github.com/Anjali503/DSA-Journey-2026/tree/master/0204-count-primes) |
 | [0217-contains-duplicate](https://github.com/Anjali503/DSA-Journey-2026/tree/master/0217-contains-duplicate) |
@@ -90,6 +91,7 @@ Maintaining consistency by solving problems daily and continuously improving alg
 | [0011-container-with-most-water](https://github.com/Anjali503/DSA-Journey-2026/tree/master/0011-container-with-most-water) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Anjali503/DSA-Journey-2026/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0125-valid-palindrome](https://github.com/Anjali503/DSA-Journey-2026/tree/master/0125-valid-palindrome) |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/Anjali503/DSA-Journey-2026/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0189-rotate-array](https://github.com/Anjali503/DSA-Journey-2026/tree/master/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/Anjali503/DSA-Journey-2026/tree/master/0283-move-zeroes) |
 | [0392-is-subsequence](https://github.com/Anjali503/DSA-Journey-2026/tree/master/0392-is-subsequence) |
@@ -146,6 +148,7 @@ Maintaining consistency by solving problems daily and continuously improving alg
 ## Binary Search
 |  |
 | ------- |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/Anjali503/DSA-Journey-2026/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [1004-max-consecutive-ones-iii](https://github.com/Anjali503/DSA-Journey-2026/tree/master/1004-max-consecutive-ones-iii) |
 ## Math
 |  |
