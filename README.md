@@ -109,6 +109,7 @@ Maintaining consistency by solving problems daily and continuously improving alg
 | [1328-break-a-palindrome](https://github.com/Anjali503/DSA-Journey-2026/tree/master/1328-break-a-palindrome) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/Anjali503/DSA-Journey-2026/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
 | [1657-determine-if-two-strings-are-close](https://github.com/Anjali503/DSA-Journey-2026/tree/master/1657-determine-if-two-strings-are-close) |
+| [1844-replace-all-digits-with-characters](https://github.com/Anjali503/DSA-Journey-2026/tree/master/1844-replace-all-digits-with-characters) |
 | [3983-subsequence-after-one-replacement](https://github.com/Anjali503/DSA-Journey-2026/tree/master/3983-subsequence-after-one-replacement) |
 ## Dynamic Programming
 |  |
