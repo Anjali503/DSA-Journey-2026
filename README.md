@@ -54,6 +54,7 @@ Maintaining consistency by solving problems daily and continuously improving alg
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Anjali503/DSA-Journey-2026/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0049-group-anagrams](https://github.com/Anjali503/DSA-Journey-2026/tree/master/0049-group-anagrams) |
 | [0053-maximum-subarray](https://github.com/Anjali503/DSA-Journey-2026/tree/master/0053-maximum-subarray) |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/Anjali503/DSA-Journey-2026/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Anjali503/DSA-Journey-2026/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0189-rotate-array](https://github.com/Anjali503/DSA-Journey-2026/tree/master/0189-rotate-array) |
 | [0204-count-primes](https://github.com/Anjali503/DSA-Journey-2026/tree/master/0204-count-primes) |
@@ -119,6 +120,7 @@ Maintaining consistency by solving problems daily and continuously improving alg
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/Anjali503/DSA-Journey-2026/tree/master/0053-maximum-subarray) |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/Anjali503/DSA-Journey-2026/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0392-is-subsequence](https://github.com/Anjali503/DSA-Journey-2026/tree/master/0392-is-subsequence) |
 | [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/Anjali503/DSA-Journey-2026/tree/master/1493-longest-subarray-of-1s-after-deleting-one-element) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Anjali503/DSA-Journey-2026/tree/master/2088-count-fertile-pyramids-in-a-land) |
