@@ -106,6 +106,7 @@ Maintaining consistency by solving problems daily and continuously improving alg
 ## String
 |  |
 | ------- |
+| [0020-valid-parentheses](https://github.com/Anjali503/DSA-Journey-2026/tree/master/0020-valid-parentheses) |
 | [0049-group-anagrams](https://github.com/Anjali503/DSA-Journey-2026/tree/master/0049-group-anagrams) |
 | [0125-valid-palindrome](https://github.com/Anjali503/DSA-Journey-2026/tree/master/0125-valid-palindrome) |
 | [0242-valid-anagram](https://github.com/Anjali503/DSA-Journey-2026/tree/master/0242-valid-anagram) |
@@ -227,4 +228,12 @@ Maintaining consistency by solving problems daily and continuously improving alg
 |  |
 | ------- |
 | [0347-top-k-frequent-elements](https://github.com/Anjali503/DSA-Journey-2026/tree/master/0347-top-k-frequent-elements) |
+## Stack
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/Anjali503/DSA-Journey-2026/tree/master/0020-valid-parentheses) |
+## Bracket Sequences
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/Anjali503/DSA-Journey-2026/tree/master/0020-valid-parentheses) |
 <!---LeetCode Topics End-->
